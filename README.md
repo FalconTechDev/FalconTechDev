@@ -9,10 +9,10 @@ Every repo says how it was measured and where it loses. I've been burned enough 
 <img src="assets/mini-falcondb.png" height="20" align="top">&nbsp; **[falcondb](https://github.com/FalconTechDev/falcondb)** &nbsp;В·&nbsp; `Rust`<br>
 A columnar analytical database, written from the storage format up. Faster than DuckDB and DataFusion on all 26 points I measured, and slower than everyone at loading Parquet.
 
-**[basalt](https://github.com/FalconTechDev/basalt)** &nbsp;В·&nbsp; `Electron В· Rust В· WebAssembly`<br>
-A desktop note-taking and investigation app. Markdown notes, an infinite collaborative board, a vault graph. Everything is plain files on disk; a Rust engine compiled to WebAssembly handles the canvas and search. The boards are the part I keep coming back to.
+<img src="https://raw.githubusercontent.com/FalconTechDev/basalt/main/docs/images/logo.png" height="20" align="top">&nbsp; **[basalt](https://github.com/FalconTechDev/basalt)** &nbsp;В·&nbsp; `Electron В· Rust В· WebAssembly`<br>
+A desktop note-taking and investigation app. Markdown notes, an infinite collaborative board, a vault graph. Everything is plain files on disk; a Rust engine compiled to WebAssembly handles the canvas and search.
 
-**[basalt-osint](https://github.com/FalconTechDev/basalt-osint)** &nbsp;В·&nbsp; `JavaScript`<br>
+<img src="https://raw.githubusercontent.com/FalconTechDev/basalt/main/docs/images/logo.png" height="20" align="top">&nbsp; **[basalt-osint](https://github.com/FalconTechDev/basalt-osint)** &nbsp;В·&nbsp; `JavaScript`<br>
 An OSINT extension for Basalt. Domain, IP, email, username, phone, crypto wallets, Telegram gifts вЂ” each check says which service it asks and what it sends. Results go straight to a board or a note.
 
 **[netwatch](https://github.com/FalconTechDev/netwatch)** &nbsp;В·&nbsp; `Rust`<br>
